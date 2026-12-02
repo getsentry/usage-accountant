@@ -236,7 +236,7 @@ def _is_retryable(error: Exception) -> bool:
 
 
 def parse_and_assert_response_series(
-    response: Mapping[Any, Any]
+    response: Mapping[Any, Any],
 ) -> Sequence[DatadogResponseSeries]:
     """
     Validates list of series objects in the API response.
