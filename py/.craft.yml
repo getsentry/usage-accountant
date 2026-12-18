@@ -11,5 +11,3 @@ preReleaseCommand: bash ../scripts/bump-version-py.sh
 releaseBranchPrefix: release-usage-accountant-py
 targets:
   - name: pypi
-  - name: sentry-pypi
-    internalPypiRepo: getsentry/pypi
